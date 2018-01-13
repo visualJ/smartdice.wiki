@@ -45,7 +45,7 @@ Communication with the smartdice devices happens trough a mqtt broker. [Eclipse 
 | smartdice/<dice_number>/roll | The smartdice publishes an (empty) event, when a roll should be executed |
 | smartdice/<dice_number>/setmode| A smartdice pushes mode changes to the application (so it can change its behavior) |
 | smartdice/<dice_number>/getmode | The application pushes mode changes to a smartdice (so it can adjust the LEDs) |
-| smartdice/<dice_number>/battery | The smartdice can push their battery staus to the webapp |
+| smartdice/<dice_number>/battery | The smartdice can push its battery status to the webapp |
 
 The two mode topics enable the mode to be set either on the device with a physical button or in the webapp. The hierarchical topic structure enables the webapp to easily listen to all smartdicerelated events and selectively listen to events from one device or all events of a certain type.
 
